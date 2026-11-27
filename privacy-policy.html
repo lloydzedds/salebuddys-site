@@ -42,7 +42,7 @@
   <main>
     <p><a href="index.html">Back to Sale Buddy</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 23, 2026</p>
+    <p class="meta">Last updated: November 26, 2026</p>
 
     <h2>Overview</h2>
     <p>
@@ -155,10 +155,11 @@
         amount still owed, returns, payments collected later, and the name of
         the person who sold. Cost prices and profit are not stored with bills.</li>
       <li>Stock changes: for each product, how many were sold, bought or
-        adjusted, so every phone can work out the stock. For the owner and
-        staff the owner allows to adjust stock, stock changed by hand is
-        stored with the reason (such as damaged, expired or found), the
-        quantity and its cost.</li>
+        adjusted, so every phone can work out the stock. Stock changed by
+        hand and the opening stock of new products are stored with the
+        reason (such as opening stock, damaged, expired or found), the
+        quantity and its cost, and only the owner and staff the owner allows
+        to adjust stock can read them.</li>
       <li>Loyalty points, for shops that turn them on: the points each bill
         earned and used, each change to a customer's points (such as a return
         or a change the owner makes), and the owner's loyalty rules (how many
@@ -169,17 +170,24 @@
         so waiters' phones and the counter see the same orders.</li>
       <li>Quotations: the customer's name and phone number, the items, and the
         notes written on them.</li>
+      <li>Voice orders, for shops that use them: how many voice orders the
+        shop made each day, and each voice order's answer for ten minutes, as
+        described under Microphone And Voice Orders. Only Sale Buddy's server
+        can read these.</li>
       <li>Activity log: a short note of what was done on each phone, such as
         &ldquo;Sale made&rdquo;, with the staff name.</li>
+      <li>For the owner, and staff the owner allows to see purchases or to
+        add and edit products: suppliers (name, how they are registered for
+        GST, GSTIN, state, phone number, email address, postal address,
+        note).</li>
       <li>For the owner, and staff the owner allows to see purchases or
-        expenses: suppliers (name, how they are registered for GST, GSTIN,
-        state, phone number, email address, postal address, note), purchases
-        with their items, prices, GST, state of supply and payments, expenses,
-        and the daily cash counts. Other staff cannot read these.</li>
+        expenses: purchases with their items, prices, GST, state of supply
+        and payments, expenses, and the daily cash counts. Other staff cannot
+        read these.</li>
     </ul>
     <p>
       Only the people in a shop can read its data, and staff can read cost
-      prices, purchases, expenses and cash counts only if the role the owner
+      prices, suppliers, purchases, expenses and cash counts only if the role the owner
       gave them allows it. Photos of suppliers' bills stay on each phone and
       are not stored in the cloud. When a staff member signs
       out, leaves the shop or is removed, the shop's data is deleted from
@@ -201,6 +209,41 @@
       a shop that uses Shop and Staff, product photos are also shared with the
       shop's other phones, as described above. Photos of suppliers' bills are
       never sent to the cloud by Sale Buddy.
+    </p>
+
+    <h2>Microphone And Voice Orders</h2>
+    <p>
+      Voice orders are part of the paid Shop and Sync plan. Sale Buddy asks
+      for microphone permission only when you tap the microphone in New Sale
+      or POS to speak an order. Your phone's own speech recognition service
+      turns what you say into text. Sale Buddy does not record, keep or send
+      the sound. Depending on your phone and the language, that speech service
+      works on the phone itself or sends the sound to its provider (such as
+      Google) under that provider's own privacy policy, as when you use the
+      microphone on your keyboard.
+    </p>
+    <p>
+      To turn the words into bill lines, Sale Buddy sends the text of the
+      order, its language, and the names and selling units of your shop's
+      products to Sale Buddy's server in Google Cloud. The server asks Google's
+      Gemini model on Vertex AI to read the order and sends back the products
+      and quantities it heard. Prices, stock and totals are worked out on your
+      phone, and nothing is added to a bill until you check the lines and tap
+      Add. Under Google Cloud's terms, Google does not use this data to train
+      its models; it may hold it for a short time to answer faster and to
+      detect abuse, as described in
+      <a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Vertex AI data governance</a>.
+    </p>
+    <p>
+      The server keeps each answer, which holds the products, the quantities
+      and the words heard for each line, for ten minutes, so that a repeated
+      request is not counted twice; it is then deleted automatically, usually
+      within a day. It also counts how many voice orders each shop makes each
+      day, to apply the plan's daily limit, and deletes each day's count after
+      about five weeks. The server's logs record the shop, the language, the
+      number of products sent, how long the request took and how much text the
+      model read and wrote, but not the words of the order or your product
+      names. You can always type an order instead of speaking it.
     </p>
 
     <h2>Phone Contacts</h2>
@@ -283,12 +326,19 @@
 
     <h2>Crash Reports</h2>
     <p>
-      If the app crashes or hits an unexpected error, Sale Buddy sends a crash
-      report to Google Firebase Crashlytics so the developer can fix the problem.
-      A report holds the error and where in the app it happened, the app
-      version, your phone model and Android version, and a random installation
-      ID. It does not include your products, sales, customers, store details, or
-      account email. Crash reports are not sent while you use a debug build. See
+      Sale Buddy asks once whether it may send crash reports, and you can change
+      your answer at any time in Settings under Crash Reports. If you agree,
+      when the app crashes or hits an unexpected error, it sends a crash report
+      to Google Firebase Crashlytics so the developer can fix the problem. A
+      report holds the error and where in the app it happened, the app version,
+      your phone model and Android version, a random installation ID, a short
+      log of what the app did just before (such as being opened or closed, and
+      earlier errors), the app's language, whether the phone is in a shop and
+      as owner or staff, and whether that shop's plan is paid. It does not
+      include your products, sales,
+      customers, prices, store details, or account email. Until you answer, a
+      crash report is kept on the phone and not sent; if you decline, it is
+      deleted. Crash reports are not sent while you use a debug build. See
       <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.
     </p>
 
@@ -298,7 +348,8 @@
       which are stored only if you sign in or use that feature, the developer
       does not receive, store, or have
       access to your products, sales, customers, or backups. The only other
-      data collection is the advertising and crash reports described above.
+      data collection is the voice orders, advertising and crash reports
+      described above.
       This version of the app has no analytics. If that changes, this policy
       will be updated first.
     </p>
@@ -326,8 +377,9 @@
       own with its products, product photos, cost prices, customers, bills,
       stock changes, loyalty points, quotations, purchases, suppliers, expenses, cash counts,
       table orders, activity log, roles, invitations and staff list, and
-      takes you out of shops you joined. You can also ask for this by
-      email at the address below; it is done within 30 days.
+      takes you out of shops you joined. The server deletes a shop's daily
+      voice order counts by itself within about five weeks. You can also ask
+      for this by email at the address below; it is done within 30 days.
     </p>
     <p>
       Your data stays until you delete it. A Google Drive backup stays in your
