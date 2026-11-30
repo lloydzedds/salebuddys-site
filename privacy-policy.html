@@ -42,7 +42,7 @@
   <main>
     <p><a href="index.html">Back to Sale Buddy</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 29, 2026</p>
+    <p class="meta">Last updated: November 30, 2026</p>
 
     <h2>Overview</h2>
     <p>
@@ -93,7 +93,7 @@
       model (such as Samsung SM-A035F), the app's version, a random ID the
       app made for that phone, when it was first and last used, and whether
       it was signed out from another of your phones. Only you can see it, in
-      Accounts and Backup under Signed-In Phones, where you can sign a phone
+      Accounts and Backup under Phones on This Account, where you can sign a phone
       out, for example one that was lost. You are also told on your other
       phones when your account is signed in on a new one. An account can be
       signed in on 3 phones at a time, or 5 in a shop paid for 10 or more
@@ -147,8 +147,18 @@
       Cloud Firestore, a database that Google runs for Sale Buddy:
     </p>
     <ul>
-      <li>The shop's name, who owns it, and until when its Shop and Sync plan
+      <li>The shop's name, who owns it, and until when its Sale Buddy Pro (Shop and Sync) plan
         counts as paid.</li>
+      <li>The shop's business profile, as the owner fills it in, so every
+        phone in the shop prints the same bills: the shop's name, contact
+        name, phone numbers, email address, postal address and description,
+        GSTIN, UPI ID, bank details (bank name, account holder, account
+        number, IFSC and branch), the note and terms printed on bills, the tax
+        setting, the invoice design, and the shop's logo and signature. Staff
+        phones show it but cannot change it.</li>
+      <li>Sellers' signatures, for sellers who draw one: the signature and the
+        seller's name, so their bills print it on every phone in the shop.
+        An account can store only the signatures drawn on its own phones.</li>
       <li>For each person in the shop: their name, email address, role (such
         as owner, Cashier or Manager), what that role allows them to do, and
         when they joined. The roles the owner makes, with their permissions,
@@ -179,9 +189,6 @@
         or a change the owner makes), and the owner's loyalty rules (how many
         points a bill earns, what a point is worth and when points can be
         used), so every phone in the shop shows the same points.</li>
-      <li>Table Orders, for shops that use them: the tables, the orders
-        running on them, and the dishes, quantities and prices on each order,
-        so waiters' phones and the counter see the same orders.</li>
       <li>Quotations: the customer's name and phone number, the items, and the
         notes written on them.</li>
       <li>Voice orders, for shops that use them: how many voice orders the
@@ -210,7 +217,7 @@
       sells it or uses it for advertising.
     </p>
     <p>
-      The Shop and Sync plan is a Google Play subscription. Google Play handles
+      The Sale Buddy Pro (Shop and Sync) plan is a Google Play subscription. Google Play handles
       the payment; Sale Buddy asks Google Play whether the plan is active and
       stores until when the shop counts as paid, when it was last paid,
       whether Google Play will renew it, and whether Google Play could not
@@ -242,7 +249,7 @@
 
     <h2>Microphone And Voice Orders</h2>
     <p>
-      Voice orders are part of the paid Shop and Sync plan. Sale Buddy asks
+      Voice orders are part of the paid Sale Buddy Pro (Shop and Sync) plan. Sale Buddy asks
       for microphone permission only when you tap the microphone in New Sale
       or POS to speak an order. Your phone's own speech recognition service
       turns what you say into text. Sale Buddy does not record, keep or send
@@ -320,7 +327,7 @@
       see your IP address. If you are offline, the app keeps working.
     </p>
 
-    <h2>Advertising And Remove Ads Purchase</h2>
+    <h2>Advertising And Plans</h2>
     <p>
       Sale Buddy is free and shows a small banner ad on some screens. Ads are
       provided by Google AdMob. To show and measure ads, AdMob may collect your
@@ -338,14 +345,16 @@
       advertisers.
     </p>
     <p>
-      You can pay once to remove ads. The purchase is handled entirely by Google
-      Play, which keeps the record against your Google account so it can be
-      restored on a new phone. Sale Buddy does not see your payment details.
+      Sale Buddy Plus and Sale Buddy Pro remove the ads; a one-time Remove Ads
+      purchase made earlier still counts. Purchases are handled entirely by
+      Google Play, which keeps the record against your Google account so it
+      can be restored on a new phone. Sale Buddy does not see your payment
+      details.
     </p>
     <p>
       To confirm that a purchase is real, the app sends Google Play's purchase
       token for it to Sale Buddy's server, which asks Google Play about it.
-      For the Shop and Sync plan, the server keeps a scrambled (hashed) copy
+      For the Sale Buddy Pro (Shop and Sync) plan, the server keeps a scrambled (hashed) copy
       of the token, the Sale Buddy account that used it, the plan, until
       when it is paid, and the shops it pays for, so renewals, cancellations
       and refunds that Google Play reports can be applied. A new plan
@@ -405,7 +414,7 @@
       email address, phone number and ways to sign in, every shop you
       own with its products, product photos, cost prices, customers, bills,
       stock changes, loyalty points, quotations, purchases, suppliers, expenses, cash counts,
-      table orders, activity log, roles, invitations and staff list, and the
+      activity log, roles, invitations and staff list, and the
       list of phones your account was signed in on, and
       takes you out of shops you joined. The server deletes a shop's daily
       voice order counts by itself within about five weeks. You can also ask
@@ -413,7 +422,7 @@
     </p>
     <p>
       Your data stays until you delete it, except a shop's cloud data, which
-      is archived 12 months after its Shop and Sync plan ended and deleted 3
+      is archived 12 months after its Sale Buddy Pro (Shop and Sync) plan ended and deleted 3
       years after it ended, as described above. A Google Drive backup stays in your Drive until you delete it. For step-by-step instructions, see
       <a href="delete-account.html">How to delete your data</a>.
     </p>
