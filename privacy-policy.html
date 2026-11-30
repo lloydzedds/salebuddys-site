@@ -42,7 +42,7 @@
   <main>
     <p><a href="index.html">Back to Sale Buddy</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: November 26, 2026</p>
+    <p class="meta">Last updated: November 29, 2026</p>
 
     <h2>Overview</h2>
     <p>
@@ -86,6 +86,20 @@
       password in a protected form that Sale Buddy never sees. Firebase may
       send you an email to confirm your email address or, when you ask, to
       reset your password.
+    </p>
+    <p>
+      So that you can see where your account is signed in, each phone you
+      sign in on keeps a small record with your account: the phone's make and
+      model (such as Samsung SM-A035F), the app's version, a random ID the
+      app made for that phone, when it was first and last used, and whether
+      it was signed out from another of your phones. Only you can see it, in
+      Accounts and Backup under Signed-In Phones, where you can sign a phone
+      out, for example one that was lost. You are also told on your other
+      phones when your account is signed in on a new one. An account can be
+      signed in on 3 phones at a time, or 5 in a shop paid for 10 or more
+      people. The record is deleted with your account. So that the phones
+      show the same names, a phone's record also carries the name you gave
+      it in Sale Buddy, such as Counter 1.
     </p>
     <p>
       When you sign in with a phone number or add one, Google sends a one-time
@@ -198,7 +212,22 @@
     <p>
       The Shop and Sync plan is a Google Play subscription. Google Play handles
       the payment; Sale Buddy asks Google Play whether the plan is active and
-      stores only until when the shop counts as paid.
+      stores until when the shop counts as paid, when it was last paid,
+      whether Google Play will renew it, and whether Google Play could not
+      take a payment, so the owner can be reminded before the plan ends.
+    </p>
+    <p>
+      If the plan ends and is not renewed, each phone keeps working with its
+      own copy of the data, but the phones stop sharing. The shop's data stays
+      in the shop's cloud database for 12 months after the plan ended. After
+      that, the server moves it into a compressed archive file in Google
+      Cloud Storage in India (Mumbai), which only Sale Buddy's server can
+      read, and removes it from the database; the shop and its list of people
+      stay. If the plan is renewed, the server brings the archive back by
+      itself and the phones carry on sharing. The archive is deleted 3 years
+      after the plan ended, or at once if the owner deletes the shop or the
+      account. The data on each phone and your Google Drive backups are not
+      affected.
     </p>
 
     <h2>Camera And Photos</h2>
@@ -376,14 +405,16 @@
       email address, phone number and ways to sign in, every shop you
       own with its products, product photos, cost prices, customers, bills,
       stock changes, loyalty points, quotations, purchases, suppliers, expenses, cash counts,
-      table orders, activity log, roles, invitations and staff list, and
+      table orders, activity log, roles, invitations and staff list, and the
+      list of phones your account was signed in on, and
       takes you out of shops you joined. The server deletes a shop's daily
       voice order counts by itself within about five weeks. You can also ask
       for this by email at the address below; it is done within 30 days.
     </p>
     <p>
-      Your data stays until you delete it. A Google Drive backup stays in your
-      Drive until you delete it. For step-by-step instructions, see
+      Your data stays until you delete it, except a shop's cloud data, which
+      is archived 12 months after its Shop and Sync plan ended and deleted 3
+      years after it ended, as described above. A Google Drive backup stays in your Drive until you delete it. For step-by-step instructions, see
       <a href="delete-account.html">How to delete your data</a>.
     </p>
 
