@@ -194,10 +194,10 @@
         used), so every phone in the shop shows the same points.</li>
       <li>Quotations: the customer's name and phone number, the items, and the
         notes written on them.</li>
-      <li>Voice orders, for shops that use them: how many voice orders the
-        shop made each day, and each voice order's answer for ten minutes, as
-        described under Microphone And Voice Orders. Only Sale Buddy's server
-        can read these.</li>
+      <li>Voice orders and photo reading, for shops that use them: how many
+        voice orders and photos the shop had read each day, and each answer
+        for ten minutes, as described under Microphone, Voice Orders And Photo
+        Reading. Only Sale Buddy's server can read these.</li>
       <li>Activity log: a short note of what was done on each phone, such as
         &ldquo;Sale made&rdquo;, with the staff name.</li>
       <li>For the owner, and staff the owner allows to see purchases or to
@@ -242,15 +242,19 @@
 
     <h2>Camera And Photos</h2>
     <p>
-      Sale Buddy asks for camera permission only when you scan a barcode.
+      Sale Buddy asks for camera permission only when you scan a barcode or
+      take a photo.
       Product photos and photos of suppliers' bills that you choose or take
       are kept on your device and are included in the backups you create. In
       a shop that uses Shop and Staff, product photos are also shared with the
       shop's other phones, as described above. Photos of suppliers' bills are
-      never sent to the cloud by Sale Buddy.
+      not stored in the cloud by Sale Buddy. A photo you ask Sale Buddy to
+      read (a supplier's bill or a customer's list) is sent to Sale Buddy's
+      server only to be read and is not kept there, as described under
+      Microphone, Voice Orders And Photo Reading.
     </p>
 
-    <h2>Microphone And Voice Orders</h2>
+    <h2>Microphone, Voice Orders And Photo Reading</h2>
     <p>
       Voice orders are part of the paid Sale Buddy Pro (Shop and Sync) plan. Sale Buddy asks
       for microphone permission only when you tap the microphone in New Sale
@@ -283,6 +287,22 @@
       number of products sent, how long the request took and how much text the
       model read and wrote, but not the words of the order or your product
       names. You can always type an order instead of speaking it.
+    </p>
+    <p>
+      Photo reading, also part of the Sale Buddy Pro plan, works the same way
+      for a photo you take or choose: a customer's handwritten or printed list
+      in New Sale or POS, or a supplier's bill in New Purchase. Sale Buddy
+      sends the photo, the app's language, and the names and units of your
+      shop's products to Sale Buddy's server, which asks the same Gemini model
+      on Vertex AI to read it. It sends back the products and quantities and,
+      for a supplier's bill, the supplier's name and GSTIN, the bill number,
+      the date, the total, and each line's price, MRP and GST as printed. A
+      supplier's bill can show the supplier's and your shop's names,
+      addresses and GSTINs; a customer's list can show anything written on
+      it. The server does not store the photo or write it in its logs; it
+      keeps the answer for ten minutes, as for voice orders, and counts the
+      photos each shop has read each day for the plan's daily limit. Nothing
+      goes on a bill or a purchase until you check the lines.
     </p>
 
     <h2>Phone Contacts</h2>
@@ -389,7 +409,8 @@
       which are stored only if you sign in or use that feature, the developer
       does not receive, store, or have
       access to your products, sales, customers, or backups. The only other
-      data collection is the voice orders, advertising and crash reports
+      data collection is the voice orders and photo reading, advertising and
+      crash reports
       described above.
       This version of the app has no analytics. If that changes, this policy
       will be updated first.
@@ -420,7 +441,7 @@
       activity log, roles, invitations and staff list, and the
       list of phones your account was signed in on, and
       takes you out of shops you joined. The server deletes a shop's daily
-      voice order counts by itself within about five weeks. You can also ask
+      voice order and photo reading counts by itself within about five weeks. You can also ask
       for this by email at the address below; it is done within 30 days.
     </p>
     <p>
