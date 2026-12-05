@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://asia-south1-project-107c0896-c98f-4e77-a41.cloudfunctions.net; connect-src https://asia-south1-project-107c0896-c98f-4e77-a41.cloudfunctions.net; base-uri 'none'; form-action 'none'">
+  <title>Shop catalogue</title>
+  <link rel="stylesheet" href="shop.css?v=1">
+</head>
+<body>
+  <!-- The shop's code comes after the # in the link. shop.js asks the
+       catalogue server for that code's products. The basket stays on this
+       page: nothing is stored, and it leaves only in the WhatsApp message
+       the customer chooses to send. -->
+  <main id="page">
+    <p id="loading" class="status" role="status" data-text="loading">Loading the catalogue…</p>
+
+    <section id="missing" class="message" hidden>
+      <h1 data-text="missingTitle">This catalogue is not available</h1>
+      <p data-text="missing">Ask the shop for a new link.</p>
+    </section>
+
+    <section id="failed" class="message" hidden>
+      <h1 data-text="failedTitle">Could not load the catalogue</h1>
+      <p data-text="failed">Check your internet and try again.</p>
+      <button id="retry" type="button" class="button" data-text="retry">Try Again</button>
+    </section>
+
+    <section id="catalogue" hidden>
+      <header class="shop-head">
+        <h1 id="shop-name"></h1>
+        <p id="shop-address" class="small" hidden></p>
+        <p id="shop-about" class="small" hidden></p>
+        <p id="shop-updated" class="small" hidden></p>
+        <p class="intro" data-text="intro">Choose what you need and send the order on WhatsApp.</p>
+        <p id="no-phone" class="notice" data-text="noPhone" hidden>
+          This shop has not given a WhatsApp number, so orders cannot be sent from this page. You can still see its products.
+        </p>
+      </header>
+
+      <div id="tools" class="tools">
+        <input id="search" type="search" maxlength="60" autocomplete="off"
+               data-placeholder="search" data-label="search"
+               placeholder="Search products" aria-label="Search products">
+        <div id="chips" class="chips" role="group" data-label="categories" aria-label="Categories" hidden></div>
+        <p id="count" class="count" role="status"></p>
+      </div>
+
+      <div id="grid" class="grid"></div>
+      <button id="more" type="button" class="secondary more" data-text="more" hidden>Show more products</button>
+      <p id="none" class="empty" data-text="noMatch" hidden>No products match your search.</p>
+      <p id="empty" class="empty" data-text="empty" hidden>This shop has not added any products yet.</p>
+
+      <p class="disclaimer" data-text="disclaimer">
+        Prices and stock come from the shop and may have changed. The shop confirms your order on WhatsApp.
+      </p>
+    </section>
+
+    <noscript>
+      <h1>This page needs JavaScript</h1>
+      <p>Turn JavaScript on to see the shop's products, or ask the shop on WhatsApp.</p>
+    </noscript>
+
+    <p class="footer"><a href="../index.html" data-text="footer">Billing by Sale Buddy</a></p>
+  </main>
+
+  <div id="bar" class="bar" hidden>
+    <div class="bar-inner">
+      <p class="bar-summary">
+        <span id="bar-count"></span> · <bdi id="bar-total" dir="ltr"></bdi> <span id="bar-extra"></span>
+      </p>
+      <button id="review-open" type="button" class="primary" data-text="review">Review Order</button>
+    </div>
+  </div>
+
+  <section id="review" class="review" hidden>
+    <div id="review-box" class="review-box" role="dialog" aria-modal="true" aria-labelledby="review-title" tabindex="-1">
+      <h2 id="review-title" data-text="reviewTitle">Your order</h2>
+      <ol id="lines" class="lines"></ol>
+      <p id="total-row" class="total-row">
+        <span data-text="total">Total</span>
+        <span class="total-value"><bdi id="review-total" dir="ltr"></bdi> <span id="review-extra" class="extra"></span></span>
+      </p>
+
+      <div class="field">
+        <label for="customer-name" data-text="yourName">Your name (optional)</label>
+        <input id="customer-name" type="text" maxlength="60" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="customer-note" data-text="note">Note for the shop (optional)</label>
+        <textarea id="customer-note" maxlength="300" rows="3"
+                  data-placeholder="notePlaceholder"
+                  placeholder="For example, delivery time or address"></textarea>
+      </div>
+
+      <button id="send" type="button" class="button" data-text="send">Send Order on WhatsApp</button>
+      <button id="review-back" type="button" class="secondary" data-text="back">Back</button>
+    </div>
+  </section>
+
+  <script src="shop.js?v=1"></script>
+</body>
+</html>

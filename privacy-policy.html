@@ -398,6 +398,38 @@
       page, our website host (GitHub Pages) can see the visitor's IP address.
     </p>
 
+    <h2>Online Catalogue</h2>
+    <p>
+      With Sale Buddy Plus or Pro, a signed-in shop owner can share an online
+      catalogue: a page at <a href="shop/">salebuddys.com/shop</a> that anyone
+      with its link can open. To make it, the app sends Sale Buddy's server
+      (Google Cloud Functions and Firestore, in India) the shop's name,
+      WhatsApp number, address and description, and for each product it
+      shows: the name, category, price, MRP, unit, whether it is in stock,
+      and a small copy of its photo. The owner can leave out categories and
+      products that are out of stock. Costs, stock counts, customers, bills
+      and suppliers are never sent, and neither are medicines sold only on
+      prescription. The app sends the catalogue again when the products
+      change, to keep the page current.
+    </p>
+    <p>
+      To check the plan, the server reads the plan recorded for the account,
+      or asks Google Play about the purchase on the phone.
+    </p>
+    <p>
+      A customer who opens the page picks products there. Their order is not
+      sent to us: their browser opens WhatsApp with the order written out,
+      addressed to the shop's number, and the customer sends it themselves.
+      The page sets no cookies and loads nothing from other websites. Like
+      any web request, Google Cloud can see the visitor's IP address and the
+      link they opened.
+    </p>
+    <p>
+      The catalogue is deleted from the server when the owner turns it off or
+      deletes their account. If the plan ends, the page stops within a few
+      days and the catalogue is deleted a month later.
+    </p>
+
     <h2>Barcode Lookup</h2>
     <p>
       If you use the barcode lookup feature, the barcode number is sent to the
