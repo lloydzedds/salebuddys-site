@@ -20,6 +20,7 @@
       copied: 'Copied',
       refused: 'If your UPI app does not open or refuses, copy the UPI ID and pay from inside the app.',
       safety: "Sale Buddy, the shop's billing app, only shows this page. It does not receive or check the payment: your UPI app pays the UPI ID above directly. Pay only if you know this shop and the name in your UPI app matches it.",
+      noApp: 'No UPI app opened on this phone. Copy the UPI ID and pay from inside your UPI app.',
       brokenTitle: 'This payment link is not complete',
       broken: 'Ask the shop to send it again.',
       footer: 'Billing by Sale Buddy'
@@ -37,6 +38,7 @@
       copied: 'कॉपी हो गई',
       refused: 'अगर आपका UPI ऐप नहीं खुलता या भुगतान नहीं लेता, तो UPI आईडी कॉपी करें और ऐप के अंदर से भुगतान करें।',
       safety: 'Sale Buddy, दुकान का बिलिंग ऐप, सिर्फ़ यह पेज दिखाता है। वह भुगतान न लेता है, न जाँचता है: आपका UPI ऐप ऊपर दी गई UPI आईडी पर सीधे भुगतान करता है। भुगतान तभी करें जब आप इस दुकान को जानते हों और आपके UPI ऐप में दिखा नाम उससे मिलता हो।',
+      noApp: 'इस फ़ोन पर कोई UPI ऐप नहीं खुला। UPI आईडी कॉपी करें और अपने UPI ऐप के अंदर से भुगतान करें।',
       brokenTitle: 'यह भुगतान लिंक पूरा नहीं है',
       broken: 'दुकान से इसे फिर से भेजने को कहें।',
       footer: 'Sale Buddy से बिलिंग'
@@ -54,6 +56,7 @@
       copied: 'કૉપિ થઈ ગયું',
       refused: 'જો તમારી UPI ઍપ ન ખૂલે કે ચુકવણી ન સ્વીકારે, તો UPI ID કૉપિ કરીને ઍપની અંદરથી ચુકવણી કરો.',
       safety: 'Sale Buddy, દુકાનની બિલિંગ ઍપ, ફક્ત આ પેજ બતાવે છે. તે ચુકવણી મેળવતી કે તપાસતી નથી: તમારી UPI ઍપ ઉપરના UPI ID પર સીધી ચુકવણી કરે છે. તમે આ દુકાનને ઓળખતા હો અને તમારી UPI ઍપમાં દેખાતું નામ તેની સાથે મળતું હોય તો જ ચુકવણી કરો.',
+      noApp: 'આ ફોન પર કોઈ UPI ઍપ ખૂલી નહીં. UPI ID કૉપિ કરો અને તમારી UPI ઍપની અંદરથી ચુકવણી કરો.',
       brokenTitle: 'આ ચુકવણી લિંક અધૂરી છે',
       broken: 'દુકાનને તે ફરીથી મોકલવા કહો.',
       footer: 'Sale Buddy દ્વારા બિલિંગ'
@@ -71,6 +74,7 @@
       copied: 'ಕಾಪಿ ಆಯಿತು',
       refused: 'ನಿಮ್ಮ UPI ಆ್ಯಪ್ ತೆರೆಯದಿದ್ದರೆ ಅಥವಾ ಪಾವತಿ ನಿರಾಕರಿಸಿದರೆ, UPI ಐಡಿ ಕಾಪಿ ಮಾಡಿ ಆ್ಯಪ್‌ನೊಳಗಿಂದ ಪಾವತಿಸಿ.',
       safety: 'ಅಂಗಡಿಯ ಬಿಲ್ಲಿಂಗ್ ಆ್ಯಪ್ Sale Buddy ಈ ಪುಟವನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ. ಅದು ಪಾವತಿಯನ್ನು ಪಡೆಯುವುದಿಲ್ಲ ಅಥವಾ ಪರಿಶೀಲಿಸುವುದಿಲ್ಲ: ನಿಮ್ಮ UPI ಆ್ಯಪ್ ಮೇಲಿನ UPI ಐಡಿಗೆ ನೇರವಾಗಿ ಪಾವತಿಸುತ್ತದೆ. ನಿಮಗೆ ಈ ಅಂಗಡಿ ಗೊತ್ತಿದ್ದರೆ ಮತ್ತು ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಾಣುವ ಹೆಸರು ಅದಕ್ಕೆ ಹೊಂದಿದರೆ ಮಾತ್ರ ಪಾವತಿಸಿ.',
+      noApp: 'ಈ ಫೋನ್‌ನಲ್ಲಿ ಯಾವುದೇ UPI ಆ್ಯಪ್ ತೆರೆಯಲಿಲ್ಲ. UPI ಐಡಿ ಕಾಪಿ ಮಾಡಿ ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನೊಳಗಿಂದ ಪಾವತಿಸಿ.',
       brokenTitle: 'ಈ ಪಾವತಿ ಲಿಂಕ್ ಪೂರ್ಣವಾಗಿಲ್ಲ',
       broken: 'ಅದನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲು ಅಂಗಡಿಗೆ ಕೇಳಿ.',
       footer: 'Sale Buddy ಮೂಲಕ ಬಿಲ್ಲಿಂಗ್'
@@ -88,6 +92,7 @@
       copied: 'நகலெடுக்கப்பட்டது',
       refused: 'உங்கள் UPI ஆப் திறக்கவில்லை அல்லது மறுத்தால், UPI ஐடியை நகலெடுத்து ஆப்பின் உள்ளிருந்து செலுத்துங்கள்.',
       safety: 'கடையின் பில்லிங் ஆப்பான Sale Buddy இந்தப் பக்கத்தை மட்டுமே காட்டுகிறது. அது பணத்தைப் பெறுவதோ சரிபார்ப்பதோ இல்லை: உங்கள் UPI ஆப் மேலே உள்ள UPI ஐடிக்கு நேரடியாகச் செலுத்துகிறது. இந்தக் கடை உங்களுக்குத் தெரிந்து, உங்கள் UPI ஆப்பில் தெரியும் பெயர் அதனுடன் பொருந்தினால் மட்டுமே செலுத்துங்கள்.',
+      noApp: 'இந்த போனில் எந்த UPI ஆப்பும் திறக்கவில்லை. UPI ஐடியை நகலெடுத்து உங்கள் UPI ஆப்பின் உள்ளிருந்து செலுத்துங்கள்.',
       brokenTitle: 'இந்தப் பணம் செலுத்தும் இணைப்பு முழுமையாக இல்லை',
       broken: 'இதை மீண்டும் அனுப்பும்படி கடையிடம் கேளுங்கள்.',
       footer: 'Sale Buddy மூலம் பில்லிங்'
@@ -105,6 +110,7 @@
       copied: 'కాపీ అయింది',
       refused: 'మీ UPI యాప్ తెరుచుకోకపోతే లేదా తిరస్కరిస్తే, UPI ఐడిని కాపీ చేసి యాప్ లోపలి నుండి చెల్లించండి.',
       safety: 'దుకాణం బిల్లింగ్ యాప్ అయిన Sale Buddy ఈ పేజీని మాత్రమే చూపిస్తుంది. అది చెల్లింపును అందుకోదు, తనిఖీ చేయదు: మీ UPI యాప్ పైన ఉన్న UPI ఐడికి నేరుగా చెల్లిస్తుంది. ఈ దుకాణం మీకు తెలిసి, మీ UPI యాప్‌లో కనిపించే పేరు దానితో సరిపోలితేనే చెల్లించండి.',
+      noApp: 'ఈ ఫోన్‌లో ఏ UPI యాప్ తెరుచుకోలేదు. UPI ఐడిని కాపీ చేసి మీ UPI యాప్ లోపలి నుండి చెల్లించండి.',
       brokenTitle: 'ఈ చెల్లింపు లింక్ పూర్తిగా లేదు',
       broken: 'దీన్ని మళ్లీ పంపమని దుకాణాన్ని అడగండి.',
       footer: 'Sale Buddy ద్వారా బిల్లింగ్'
@@ -122,6 +128,7 @@
       copied: 'کاپی ہو گئی',
       refused: 'اگر آپ کی UPI ایپ نہ کھلے یا ادائیگی سے انکار کرے تو UPI آئی ڈی کاپی کریں اور ایپ کے اندر سے ادائیگی کریں۔',
       safety: 'دکان کی بلنگ ایپ Sale Buddy صرف یہ صفحہ دکھاتی ہے۔ وہ ادائیگی نہ وصول کرتی ہے نہ جانچتی ہے: آپ کی UPI ایپ اوپر دی گئی UPI آئی ڈی پر براہ راست ادائیگی کرتی ہے۔ ادائیگی صرف تب کریں جب آپ اس دکان کو جانتے ہوں اور آپ کی UPI ایپ میں دکھایا گیا نام اس سے ملتا ہو۔',
+      noApp: 'اس فون پر کوئی UPI ایپ نہیں کھلی۔ UPI آئی ڈی کاپی کریں اور اپنی UPI ایپ کے اندر سے ادائیگی کریں۔',
       brokenTitle: 'یہ ادائیگی کا لنک مکمل نہیں ہے',
       broken: 'دکان سے اسے دوبارہ بھیجنے کو کہیں۔',
       footer: 'Sale Buddy سے بلنگ'
@@ -218,6 +225,28 @@
     byId('pay').hidden = true;
     byId('other').hidden = true;
     byId('computer').hidden = false;
+  }
+
+  // A phone with no UPI app ignores the link, so say so when the page is
+  // still in front a moment after a tap.
+  var waiting = 0;
+  function left() {
+    window.clearTimeout(waiting);
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) left();
+  });
+  window.addEventListener('blur', left);
+  window.addEventListener('pagehide', left);
+  var openers = ['pay', 'other', 'app-gpay', 'app-phonepe', 'app-paytm'];
+  for (var j = 0; j < openers.length; j++) {
+    byId(openers[j]).addEventListener('click', function () {
+      window.clearTimeout(waiting);
+      byId('no-app').hidden = true;
+      waiting = window.setTimeout(function () {
+        if (!document.hidden) byId('no-app').hidden = false;
+      }, 2500);
+    });
   }
 
   var copy = byId('copy');
