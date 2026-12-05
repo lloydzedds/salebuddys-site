@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Pay by UPI</title>
+  <link rel="stylesheet" href="pay.css">
+</head>
+<body>
+  <!-- The payment details come after the # in the link. Browsers never send
+       that part to this website: pay.js reads it on the customer's phone. -->
+  <main>
+    <section id="payment" hidden>
+      <p class="label" data-text="paymentTo">Payment to</p>
+      <h1 id="shop"></h1>
+      <p class="amount"><bdi id="amount"></bdi></p>
+      <p id="note-row" class="detail" hidden>
+        <span data-text="for">For</span>: <bdi id="note"></bdi>
+      </p>
+      <p class="detail">
+        <span data-text="upiId">UPI ID</span>: <bdi id="upi" dir="ltr"></bdi>
+      </p>
+
+      <a id="pay" class="button" href="#" data-text="pay">Pay with a UPI app</a>
+
+      <div id="iphone" hidden>
+        <p class="hint" data-text="iphone">On iPhone, choose your UPI app:</p>
+        <div class="apps">
+          <a id="app-gpay" class="button small" href="#">Google Pay</a>
+          <a id="app-phonepe" class="button small" href="#">PhonePe</a>
+          <a id="app-paytm" class="button small" href="#">Paytm</a>
+        </div>
+      </div>
+
+      <p id="computer" class="hint" data-text="computer" hidden>
+        Open this link on the phone that has your UPI app, or pay to the UPI ID above.
+      </p>
+
+      <p class="links">
+        <a id="other" href="#" data-text="other">Pay a different amount</a>
+        <button id="copy" type="button" data-text="copy">Copy UPI ID</button>
+      </p>
+      <p class="hint" data-text="refused">
+        If your UPI app does not open or refuses, copy the UPI ID and pay from inside the app.
+      </p>
+
+      <p class="safety" data-text="safety">
+        Sale Buddy, the shop's billing app, only shows this page. It does not
+        receive or check the payment: your UPI app pays the UPI ID above
+        directly. Pay only if you know this shop and the name in your UPI app
+        matches it.
+      </p>
+    </section>
+
+    <section id="broken" hidden>
+      <h1 data-text="brokenTitle">This payment link is not complete</h1>
+      <p data-text="broken">Ask the shop to send it again.</p>
+    </section>
+
+    <noscript>
+      <h1>This page needs JavaScript</h1>
+      <p>Turn JavaScript on to open your UPI app, or ask the shop for its UPI ID.</p>
+    </noscript>
+
+    <p class="footer"><a href="../index.html" data-text="footer">Billing by Sale Buddy</a></p>
+  </main>
+  <script src="pay.js"></script>
+</body>
+</html>
